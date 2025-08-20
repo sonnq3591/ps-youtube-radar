@@ -1,0 +1,37 @@
+# YouTube Trending Video Scraper Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+requests>=2.31.0
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+pandas>=2.0.0
+python-dateutil>=2.8.2
+
+# Logging and file handling
+pathlib2>=2.3.7; python_version < '3.4'
+
+# JSON handling (built-in, but ensuring compatibility)
+# json - built-in module
+
+# CSV handling (built-in, but ensuring pandas for advanced features)
+# csv - built-in module
+
+# Date/time handling
+pytz>=2023.3
+
+# Optional: For advanced data analysis
+numpy>=1.24.0
+openpyxl>=3.1.0  # For Excel export if needed
+
+# Optional: For data visualization (if you want to add charts later)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Development dependencies (optional)
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0
+
+google-api-python-client 
+google-auth
